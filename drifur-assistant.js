@@ -9,7 +9,7 @@
 
   var script = document.currentScript;
   var ENDPOINT = (script && script.dataset.endpoint) || "/.netlify/functions/drifur-assistant";
-  var AMAZON_URL = (script && script.dataset.amazon) || "https://a.co/d/0fYlR7fh";
+  var AMAZON_URL = (script && script.dataset.amazon) || "https://www.amazon.com/dp/B0H4L84LRG?maas=maas_adg_F9EB802AC9B4F845C40D6C666B9D7E80_afap_abs&ref_=aa_maas&tag=maas";
   var GREETING = "Hi, I'm the DRIFUR assistant. Tap the circle and ask me anything about the 3-in-1 pet hair kit for cats and dogs.";
 
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
